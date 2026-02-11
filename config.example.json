@@ -1,0 +1,21 @@
+{
+  "mappings": [
+    {
+      "extension": "csv",
+      "label": "Numbersで開く",
+      "command": "open -a 'Numbers' \"{file}\""
+    },
+    {
+      "extension": "txt",
+      "label": "VSCodeで開く",
+      "command": "code \"{file}\""
+    },
+    {
+      "extension": "md",
+      "label": "マークダウンプレビュー",
+      "command": "open -a 'Marked 2' \"{file}\""
+    }
+  ],
+  "default_action": "open \"{file}\"",
+  "show_notification": true
+}
